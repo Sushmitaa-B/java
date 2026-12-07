@@ -171,4 +171,54 @@ class Main {
 OUTPUT:
 aatimhsuS
 
-7.
+7.//number reverse printing 
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+       Scanner sc= new Scanner (System.in);
+       int no= sc.nextInt();
+       int reverse=0;
+       int temp=no;
+         while(temp>0){
+             int dig = temp%10;
+             reverse= reverse*10+dig;
+             temp=temp/10;
+         }
+        
+        System.out.println(reverse);
+       
+    }
+}
+
+OUTPUT:
+4831
+1384
+
+8.//palindrome
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+       Scanner sc= new Scanner (System.in);
+       String str="MALAYALAM";
+        int left=0;
+        int right=str.length()-1;
+        boolean result=true;
+       while(left<right){
+           if(str.charAt(left)!=str.charAt(right)){
+               result=false;
+               break;
+           }
+           else{
+               System.out.println("Palindrome");
+               break;
+       }}
+        
+        
+        
+       
+    }
+}
+Palindrome
+
+9.
+
