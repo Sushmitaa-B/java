@@ -1,0 +1,102 @@
+1.// Reverse pattern in name
+class Main {
+    public static void main(String[] args) {
+
+        String name = "SUSHMITAA";
+
+        for (int i = 1; i <= name.length(); i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print(name.charAt(j) + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+OUTPUT:
+S 
+S U 
+S U S 
+S U S H 
+S U S H M 
+S U S H M I 
+S U S H M I T 
+S U S H M I T A 
+S U S H M I T A A 
+
+2.//even and odd count of numbers in an array
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+       int[] nums={10,15,20,25,30};
+        int even=0;
+        int odd=0;
+         for(int i=0;i<nums.length;i++){
+             if(nums[i]%2==0){
+                 even++;
+             }
+             else{
+                 odd++;
+             }
+         }
+        System.out.println("Even count: "+even);
+        System.out.println("Odd count: "+odd);
+    }
+}
+
+OUTPUT:
+Even count: 3
+Odd count: 2
+
+3.// second largest number in an array
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        int[] nums = {10,50,30,40,20};
+        Arrays.sort(nums);
+        System.out.print(nums[nums.length-2]);
+        
+    }
+}
+OUTPUT:
+40
+
+4.// LINKED LIST
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+       LinkedList<Integer> list=new LinkedList<>();
+        list.add(100);
+        list.add(80);
+        list.add(75);
+        list.add(58);
+        list.add(20);
+        System.out.println(list);
+
+        //1 st move 58 to first position
+        list.remove(3);
+        list.addFirst(58);
+        System.out.println("1: "+list);
+
+        //2 nd move 80 to last
+        list.remove(2);
+        list.addLast(80);
+        System.out.println("2: "+list);
+
+        //3 rd remove 100
+        list.remove(1);
+        System.out.println("3: "+list);
+
+        //4 to check the num 10 is in the array (contains 10 )
+        System.out.println(list.contains(10));
+    }
+}
+OUTPUT:
+[100, 80, 75, 58, 20]
+1: [58, 100, 80, 75, 20]
+2: [58, 100, 75, 20, 80]
+3: [58, 75, 20, 80]
+false
+
+5.
