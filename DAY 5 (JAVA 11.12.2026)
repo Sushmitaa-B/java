@@ -1,0 +1,100 @@
+// Online Java Compiler (Editor)
+// Write and run Java online using this editor.
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        int graph[][]=new int[5][6];
+
+        graph[0][0]=1;
+        graph[0][5]=1;
+        
+        graph[1][1]=1;
+        graph[1][4]=1;
+        
+        graph[2][2]=1;
+        graph[2][3]=1;
+
+        graph[3][1]=1;
+        graph[3][4]=1;
+
+        graph[4][0]=1;
+        graph[4][5]=1;
+
+        for(int i=0;i<5;i++){
+            for(int j=0;j<6;j++){
+                System.out.print(graph[i][j]+" ");
+            }
+            System.out.println();
+        }
+           
+    }
+}
+
+OUTPUT:
+1 0 0 0 0 1 
+0 1 0 0 1 0 
+0 0 1 1 0 0 
+0 1 0 0 1 0 
+1 0 0 0 0 1 
+
+
+
+2.//
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
+
+        for (int i = 0; i < 7; i++) {
+            graph.add(new ArrayList<>());
+        }
+
+        // A
+        graph.get(0).add(1);
+        graph.get(0).add(2);
+        graph.get(0).add(3);
+
+        // B
+        graph.get(1).add(0);
+        graph.get(1).add(3);
+        graph.get(1).add(4);
+
+        // C
+        graph.get(2).add(0);
+        graph.get(2).add(3);
+
+        // D
+        graph.get(3).add(0);
+        graph.get(3).add(1);
+        graph.get(3).add(2);
+
+        //E
+        graph.get(4).add(2);
+        graph.get(4).add(6);
+
+        //F
+        graph.get(5).add(3);
+        graph.get(5).add(6);
+
+        //G
+        graph.get(6).add(5);
+        graph.get(6).add(6);
+
+        // Print graph
+        for (int i = 0; i < 7; i++) {
+            System.out.println((char)('A' + i) + " --> " + graph.get(i));
+        }
+    }
+}
+
+OUTPUT:
+A --> [1, 2, 3]
+B --> [0, 3, 4]
+C --> [0, 3]
+D --> [0, 1, 2]
+E --> [2, 6]
+F --> [3, 6]
+G --> [5, 6]
+
